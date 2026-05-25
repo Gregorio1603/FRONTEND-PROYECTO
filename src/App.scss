@@ -1,0 +1,32 @@
+$primary-color: #0275d8;
+$secondary-color: #5cb85c;
+$bg-gradient: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+
+body {
+  background: $bg-gradient;
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.main-card {
+  border: none;
+  border-radius: 15px;
+  background-color: rgba(255, 255, 255, 0.95);
+  
+  .card-title h2 {
+    color: $primary-color;
+    font-weight: 700;
+  }
+}
+
+.section-title {
+  border-left: 4px solid $primary-color;
+  padding-left: 10px;
+  font-weight: 600;
+}
+
+.section-title-alt {
+  border-left: 4px solid $secondary-color;
+  padding-left: 10px;
+  font-weight: 600;
+}
